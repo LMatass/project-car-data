@@ -1,0 +1,574 @@
+[
+  {
+    "slug": {
+      "en": "project-car-inspection",
+      "es-ES": "revision-coche-proyecto"
+    },
+    "title": {
+      "en": "Project car pre-purchase inspection",
+      "es-ES": "Revisión antes de comprar un coche proyecto"
+    },
+    "description": {
+      "en": "A printable checklist for looking at a cheap project car: paperwork, rust, engine, drivetrain, brakes and the test drive.",
+      "es-ES": "Lista imprimible para ver un coche proyecto barato: papeles, óxido, motor, transmisión, frenos y prueba."
+    },
+    "intro": {
+      "en": "Take this to the viewing, tick as you go, and bring a torch, a magnet, gloves and a friend who will tell you to walk away.",
+      "es-ES": "Llévala a la visita, marca según avanzas y lleva linterna, un imán, guantes y un amigo que te diga cuándo irte."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Paperwork",
+          "es-ES": "Papeles"
+        },
+        "items": {
+          "en": [
+            "Registration document matches the seller and the VIN on the car",
+            "VIN plate, stamped VIN and documents all agree",
+            "Inspection history and any recent fail sheets",
+            "Receipts for major work (cambelt, clutch, welding)",
+            "No outstanding finance or theft markers (check online)"
+          ],
+          "es-ES": [
+            "El permiso de circulación coincide con el vendedor y el bastidor",
+            "Placa, número de bastidor grabado y papeles coinciden",
+            "Historial de ITV y hojas de rechazo recientes",
+            "Facturas de trabajos grandes (distribución, embrague, soldaduras)",
+            "Sin cargas ni denuncias de robo (consúltalo en línea)"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Body and rust",
+          "es-ES": "Carrocería y óxido"
+        },
+        "items": {
+          "en": [
+            "Sills, jacking points and floor pans from underneath",
+            "Wheel arches, rear quarters and door bottoms",
+            "Strut tops and suspension mounts",
+            "Boot floor and spare wheel well (lift the carpet)",
+            "Magnet test on suspect panels for filler",
+            "Panel gaps and paint mismatch that hint at past crashes"
+          ],
+          "es-ES": [
+            "Taloneras, puntos de gato y suelo por debajo",
+            "Pasos de rueda, aletas traseras y bajos de puertas",
+            "Torretas y anclajes de suspensión",
+            "Suelo del maletero y hueco de rueda de repuesto (levanta la moqueta)",
+            "Prueba del imán en paneles sospechosos de masilla",
+            "Holguras entre paneles y diferencias de pintura por golpes"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Engine (start it cold)",
+          "es-ES": "Motor (arráncalo en frío)"
+        },
+        "items": {
+          "en": [
+            "Engine is cold when you arrive (hand on the block)",
+            "Oil level and colour; no mayonnaise under the filler cap",
+            "Coolant level and colour; no oil film",
+            "Starts easily; no heavy smoke once warm",
+            "No knocking, rattling cambelt or chain noise",
+            "Leaks underneath after it has run a while"
+          ],
+          "es-ES": [
+            "El motor está frío al llegar (mano en el bloque)",
+            "Nivel y color del aceite; sin mayonesa en el tapón",
+            "Nivel y color del refrigerante; sin película de aceite",
+            "Arranca bien; sin humo fuerte una vez caliente",
+            "Sin golpeteos ni ruido de correa o cadena de distribución",
+            "Sin fugas debajo después de un rato en marcha"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Brakes, steering and suspension",
+          "es-ES": "Frenos, dirección y suspensión"
+        },
+        "items": {
+          "en": [
+            "Disc and pad thickness; brake fluid level and colour",
+            "Handbrake holds on a slope",
+            "No play in the steering or clunks over bumps",
+            "Tyres: age, even wear and matching brands",
+            "Bushes and ball joints not split or loose"
+          ],
+          "es-ES": [
+            "Grosor de discos y pastillas; nivel y color del líquido de frenos",
+            "El freno de mano sujeta en cuesta",
+            "Sin holgura en la dirección ni golpes en baches",
+            "Neumáticos: antigüedad, desgaste uniforme y misma marca",
+            "Silentblocks y rótulas sin grietas ni holguras"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Test drive",
+          "es-ES": "Prueba en carretera"
+        },
+        "items": {
+          "en": [
+            "Clutch bites at a normal height and does not slip",
+            "Gears engage cleanly, including reverse",
+            "Pulls straight under braking",
+            "Temperature gauge settles; fan cuts in",
+            "Warning lights come on at ignition and then go out"
+          ],
+          "es-ES": [
+            "El embrague muerde a una altura normal y no patina",
+            "Las marchas entran bien, marcha atrás incluida",
+            "Frena recto",
+            "La temperatura se estabiliza y salta el ventilador",
+            "Los testigos se encienden al dar contacto y luego se apagan"
+          ]
+        }
+      }
+    ],
+    "url": {
+      "en": "https://shitboxgarage.com/checklists/project-car-inspection/",
+      "es-ES": "https://shitboxgarage.com/es/listas/revision-coche-proyecto/"
+    }
+  },
+  {
+    "slug": {
+      "en": "first-start-after-storage",
+      "es-ES": "arrancar-coche-parado"
+    },
+    "title": {
+      "en": "First start after long storage",
+      "es-ES": "Arrancar un coche que lleva años parado"
+    },
+    "description": {
+      "en": "A printable checklist for waking up a car or bike that has sat for months or years without damaging the engine.",
+      "es-ES": "Lista imprimible para despertar un coche o una moto que lleva meses o años parado sin dañar el motor."
+    },
+    "intro": {
+      "en": "Patience is cheaper than a new engine. Work through this before you turn the key, and stop if anything looks wrong.",
+      "es-ES": "La paciencia sale más barata que un motor nuevo. Repasa esto antes de girar la llave y para si algo no cuadra."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Before anything turns",
+          "es-ES": "Antes de girar nada"
+        },
+        "items": {
+          "en": [
+            "Check for rodent nests and chewed wiring in the engine bay and airbox",
+            "Turn the engine by hand on the crank bolt to confirm it is not seized",
+            "Drain old fuel if it smells of varnish; refill with fresh fuel",
+            "Change the oil and filter; old oil holds acids and moisture",
+            "Check coolant level and condition"
+          ],
+          "es-ES": [
+            "Busca nidos de roedores y cables mordidos en el vano y la caja del filtro",
+            "Gira el motor a mano por el tornillo del cigüeñal para ver que no está gripado",
+            "Vacía la gasolina vieja si huele a barniz y pon gasolina nueva",
+            "Cambia aceite y filtro; el aceite viejo acumula ácidos y humedad",
+            "Revisa nivel y estado del refrigerante"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Fuel and ignition",
+          "es-ES": "Combustible y encendido"
+        },
+        "items": {
+          "en": [
+            "Inspect fuel lines and hoses for cracks; replace the fuel filter",
+            "Clean or check carburettor float bowls and jets (carb engines)",
+            "Pull the spark plugs; a few drops of oil in each cylinder",
+            "Crank with plugs out (or fuel pump disabled) until oil pressure shows",
+            "Fit new or cleaned plugs and check the leads"
+          ],
+          "es-ES": [
+            "Revisa tubos y manguitos de combustible por grietas; cambia el filtro",
+            "Limpia o revisa cubas y chiclés del carburador (motores de carburación)",
+            "Quita las bujías y echa unas gotas de aceite en cada cilindro",
+            "Haz girar el motor sin bujías (o sin bomba) hasta ver presión de aceite",
+            "Pon bujías nuevas o limpias y revisa los cables"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Battery and electrics",
+          "es-ES": "Batería y electricidad"
+        },
+        "items": {
+          "en": [
+            "Charge or replace the battery; clean the terminals",
+            "Check the earth straps and main fuse",
+            "Lights, horn and wipers before the first drive"
+          ],
+          "es-ES": [
+            "Carga o cambia la batería; limpia los bornes",
+            "Revisa las masas y el fusible principal",
+            "Luces, claxon y limpiaparabrisas antes de la primera salida"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Before it moves",
+          "es-ES": "Antes de moverlo"
+        },
+        "items": {
+          "en": [
+            "Brakes: free the calipers, check hoses, replace old fluid",
+            "Tyres: inflate, check for flat spots, cracks and age",
+            "Belts: cracked or glazed auxiliary belts and the cambelt age",
+            "Let it idle to temperature and watch for leaks and the gauge"
+          ],
+          "es-ES": [
+            "Frenos: libera las pinzas, revisa latiguillos y cambia el líquido viejo",
+            "Neumáticos: hincha y revisa planos, grietas y antigüedad",
+            "Correas: auxiliares agrietadas o cristalizadas y edad de la distribución",
+            "Déjalo al ralentí hasta coger temperatura vigilando fugas y la aguja"
+          ]
+        }
+      }
+    ],
+    "url": {
+      "en": "https://shitboxgarage.com/checklists/first-start-after-storage/",
+      "es-ES": "https://shitboxgarage.com/es/listas/arrancar-coche-parado/"
+    }
+  },
+  {
+    "slug": {
+      "en": "winter-storage",
+      "es-ES": "guardar-coche-invierno"
+    },
+    "title": {
+      "en": "Laying up a project car for winter",
+      "es-ES": "Guardar un coche proyecto en invierno"
+    },
+    "description": {
+      "en": "A printable checklist for storing a project car or bike for months so it starts again in spring.",
+      "es-ES": "Lista imprimible para guardar un coche proyecto o una moto durante meses y que vuelva a arrancar en primavera."
+    },
+    "intro": {
+      "en": "An afternoon now saves a weekend of fixing in spring.",
+      "es-ES": "Una tarde ahora te ahorra un fin de semana de arreglos en primavera."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Fluids and fuel",
+          "es-ES": "Líquidos y combustible"
+        },
+        "items": {
+          "en": [
+            "Fresh oil and filter before storage, not after",
+            "Fill the tank and add fuel stabiliser; run it through",
+            "Antifreeze strength suits the coldest night"
+          ],
+          "es-ES": [
+            "Aceite y filtro nuevos antes de guardarlo, no después",
+            "Depósito lleno con estabilizador; deja que circule",
+            "Concentración de anticongelante para la noche más fría"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Body and interior",
+          "es-ES": "Carrocería e interior"
+        },
+        "items": {
+          "en": [
+            "Wash and dry, including underneath and the arches",
+            "Breathable cover, never plastic sheet",
+            "Moisture traps inside; crack a window if the space is dry and secure",
+            "Block the exhaust and intake against rodents (and leave a note on the wheel)"
+          ],
+          "es-ES": [
+            "Lávalo y sécalo, también por debajo y los pasos de rueda",
+            "Funda transpirable, nunca plástico",
+            "Absorbehumedad dentro; deja una ventana entreabierta si el sitio es seco y seguro",
+            "Tapa escape y admisión contra roedores (y deja una nota en el volante)"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Battery, tyres and brakes",
+          "es-ES": "Batería, neumáticos y frenos"
+        },
+        "items": {
+          "en": [
+            "Battery on a maintenance charger, or disconnected",
+            "Tyres a little over normal pressure, or the car on stands",
+            "Handbrake off with the wheels chocked, so shoes do not stick"
+          ],
+          "es-ES": [
+            "Batería con mantenedor de carga, o desconectada",
+            "Neumáticos con algo más de presión, o el coche sobre caballetes",
+            "Freno de mano quitado y ruedas calzadas para que no se peguen las zapatas"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Plan the spring jobs",
+          "es-ES": "Planifica los trabajos de primavera"
+        },
+        "items": {
+          "en": [
+            "Write down every fault you noticed this season",
+            "List the parts to order and who is doing which job",
+            "Note the insurance and inspection dates"
+          ],
+          "es-ES": [
+            "Apunta cada fallo que notaste esta temporada",
+            "Lista las piezas a pedir y quién hace cada trabajo",
+            "Anota fechas del seguro y de la ITV"
+          ]
+        }
+      }
+    ],
+    "url": {
+      "en": "https://shitboxgarage.com/checklists/winter-storage/",
+      "es-ES": "https://shitboxgarage.com/es/listas/guardar-coche-invierno/"
+    }
+  },
+  {
+    "slug": {
+      "en": "track-day-preparation",
+      "es-ES": "preparar-tanda-circuito"
+    },
+    "title": {
+      "en": "Track day preparation for a project car",
+      "es-ES": "Preparar el coche para un día de circuito"
+    },
+    "description": {
+      "en": "A printable checklist for getting an older car ready for its first track day: brakes, fluids, tyres, safety and what to pack.",
+      "es-ES": "Lista imprimible para preparar un coche veterano para su primera tanda: frenos, líquidos, neumáticos, seguridad y qué llevar."
+    },
+    "intro": {
+      "en": "Most track day problems start in the car park the week before. Go through this with time to fix what you find, and read the organiser's rules.",
+      "es-ES": "Casi todos los problemas en circuito empiezan la semana antes. Repásala con tiempo para arreglar lo que encuentres y lee las normas del organizador."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Brakes",
+          "es-ES": "Frenos"
+        },
+        "items": {
+          "en": [
+            "Pads with plenty of material, ideally a compound meant for track use",
+            "Discs not cracked or worn below minimum thickness",
+            "Fresh high-temperature brake fluid, bled properly",
+            "Hoses and lines free of cracks and leaks"
+          ],
+          "es-ES": [
+            "Pastillas con material de sobra, mejor de un compuesto para circuito",
+            "Discos sin grietas ni por debajo del espesor mínimo",
+            "Líquido de frenos nuevo de alta temperatura, bien purgado",
+            "Latiguillos y tubos sin grietas ni fugas"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Engine and fluids",
+          "es-ES": "Motor y líquidos"
+        },
+        "items": {
+          "en": [
+            "Oil changed and level checked; bring a spare litre",
+            "Coolant topped up; hoses and clamps tight",
+            "No oil, fuel or coolant leaks (most organisers check)",
+            "Battery firmly clamped down"
+          ],
+          "es-ES": [
+            "Aceite cambiado y nivel revisado; lleva un litro de repuesto",
+            "Refrigerante a nivel; manguitos y abrazaderas apretados",
+            "Sin fugas de aceite, gasolina o refrigerante (suelen revisarlo)",
+            "Batería bien sujeta"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Wheels and tyres",
+          "es-ES": "Ruedas y neumáticos"
+        },
+        "items": {
+          "en": [
+            "Tyres with good tread, no cracks, and a similar age front to back",
+            "Wheel nuts torqued to spec, and rechecked between sessions",
+            "Wheel bearings and suspension joints without play",
+            "A tyre gauge to check hot pressures"
+          ],
+          "es-ES": [
+            "Neumáticos con dibujo, sin grietas y de edad parecida",
+            "Tuercas de rueda al par correcto, y revisadas entre tandas",
+            "Rodamientos y rótulas sin holgura",
+            "Manómetro para revisar presiones en caliente"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Safety and paperwork",
+          "es-ES": "Seguridad y papeles"
+        },
+        "items": {
+          "en": [
+            "Helmet that meets the organiser's standard",
+            "Loose items out of the cabin and boot",
+            "Front and rear towing eyes fitted or packed",
+            "Booking, licence and any insurance the organiser requires"
+          ],
+          "es-ES": [
+            "Casco que cumpla la norma que pide el organizador",
+            "Nada suelto en el habitáculo ni en el maletero",
+            "Ganchos de remolque delante y detrás, montados o en el coche",
+            "Reserva, carné y el seguro que pida el organizador"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "What to pack",
+          "es-ES": "Qué llevar"
+        },
+        "items": {
+          "en": [
+            "Torque wrench, jack and basic tools",
+            "Spare oil, coolant and brake fluid",
+            "Water, food and a chair for between sessions",
+            "A notebook (or your garage app) to write down what the car needs next"
+          ],
+          "es-ES": [
+            "Llave dinamométrica, gato y herramienta básica",
+            "Aceite, refrigerante y líquido de frenos de repuesto",
+            "Agua, comida y una silla para entre tandas",
+            "Una libreta (o tu app de taller) para apuntar lo que necesita el coche"
+          ]
+        }
+      }
+    ],
+    "url": {
+      "en": "https://shitboxgarage.com/checklists/track-day-preparation/",
+      "es-ES": "https://shitboxgarage.com/es/listas/preparar-tanda-circuito/"
+    }
+  },
+  {
+    "slug": {
+      "en": "old-car-road-trip",
+      "es-ES": "viaje-largo-coche-clasico"
+    },
+    "title": {
+      "en": "Long road trip in an old car",
+      "es-ES": "Viaje largo con un coche viejo"
+    },
+    "description": {
+      "en": "A printable checklist for taking an older car or project car on a long drive: checks before leaving, what to carry and daily checks on the road.",
+      "es-ES": "Lista imprimible para hacer un viaje largo con un coche viejo o proyecto: revisiones antes de salir, qué llevar y revisiones diarias en ruta."
+    },
+    "intro": {
+      "en": "Old cars love long drives as long as you look after them. Do the big checks a week before so there is time to order parts.",
+      "es-ES": "A los coches viejos les encantan los viajes largos si los cuidas. Haz las revisiones grandes una semana antes para tener tiempo de pedir piezas."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "A week before",
+          "es-ES": "Una semana antes"
+        },
+        "items": {
+          "en": [
+            "Oil and filter change if it is due soon",
+            "Cooling system: hoses, radiator cap, fan and a pressure check if unsure",
+            "Belts and their tension",
+            "Brakes, tyres (including the spare) and lights",
+            "A test drive of at least an hour"
+          ],
+          "es-ES": [
+            "Cambio de aceite y filtro si le toca pronto",
+            "Refrigeración: manguitos, tapón, ventilador y prueba de presión si dudas",
+            "Correas y su tensión",
+            "Frenos, neumáticos (también el de repuesto) y luces",
+            "Una prueba de al menos una hora"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "What to carry",
+          "es-ES": "Qué llevar"
+        },
+        "items": {
+          "en": [
+            "Basic toolkit, multimeter, cable ties and tape",
+            "Spare fuses, bulbs and the auxiliary belt",
+            "A litre of oil and some coolant",
+            "Jump leads or a jump starter",
+            "Breakdown cover details and the car's papers"
+          ],
+          "es-ES": [
+            "Herramienta básica, multímetro, bridas y cinta",
+            "Fusibles, bombillas y la correa auxiliar de repuesto",
+            "Un litro de aceite y algo de refrigerante",
+            "Pinzas o arrancador de batería",
+            "Datos de la asistencia en carretera y papeles del coche"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Every morning on the road",
+          "es-ES": "Cada mañana en ruta"
+        },
+        "items": {
+          "en": [
+            "Oil and coolant levels with the engine cold",
+            "A look underneath for new drips",
+            "Tyre pressures and a walk round for damage",
+            "Lights and indicators working"
+          ],
+          "es-ES": [
+            "Niveles de aceite y refrigerante en frío",
+            "Un vistazo debajo por si hay goteos nuevos",
+            "Presiones y una vuelta al coche buscando daños",
+            "Luces e intermitentes funcionando"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "While driving",
+          "es-ES": "Mientras conduces"
+        },
+        "items": {
+          "en": [
+            "Watch the temperature gauge, especially in traffic and on climbs",
+            "Plan fuel stops before the tank gets low; old gauges lie",
+            "Stop and investigate new noises or smells early"
+          ],
+          "es-ES": [
+            "Vigila la temperatura, sobre todo en atascos y subidas",
+            "Planea los repostajes antes de ir justo; los indicadores viejos engañan",
+            "Para y revisa pronto cualquier ruido u olor nuevo"
+          ]
+        }
+      }
+    ],
+    "url": {
+      "en": "https://shitboxgarage.com/checklists/old-car-road-trip/",
+      "es-ES": "https://shitboxgarage.com/es/listas/viaje-largo-coche-clasico/"
+    }
+  }
+]

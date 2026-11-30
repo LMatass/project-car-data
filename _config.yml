@@ -1,0 +1,5 @@
+title: Project car data
+description: Open data for project cars - tyre sizes, speedometer error, classic car age dates and workshop checklists. By Shitbox Garage.
+theme: jekyll-theme-cayman
+url: https://lmatass.github.io
+baseurl: /project-car-data
