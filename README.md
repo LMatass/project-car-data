@@ -15,6 +15,8 @@ project cars together. Use the calculators for any size or year not listed:
 - [Engine displacement and compression calculator](https://shitboxgarage.com/engine-calculator/?utm_source=github&utm_medium=open-data)
 - [Power-to-weight calculator](https://shitboxgarage.com/power-to-weight-calculator/?utm_source=github&utm_medium=open-data)
 - [Classic car age calculator](https://shitboxgarage.com/classic-car-age-calculator/?utm_source=github&utm_medium=open-data)
+- [Tyre size chart and equivalents](https://shitboxgarage.com/tyre-size-chart/?utm_source=github&utm_medium=open-data) · [Tabla de equivalencias](https://shitboxgarage.com/es/tabla-equivalencias-neumaticos/?utm_source=github&utm_medium=open-data)
+- [Load index and speed rating chart](https://shitboxgarage.com/tyre-load-index-chart/?utm_source=github&utm_medium=open-data)
 - [VIN decoder and recall check](https://shitboxgarage.com/vin/?utm_source=github&utm_medium=open-data)
 
 ## Files
@@ -24,6 +26,8 @@ project cars together. Use the calculators for any size or year not listed:
 | [data/tyre-sizes.csv](data/tyre-sizes.csv) | 91 common passenger and 4x4 sizes: sidewall, diameter, circumference, revs per km and mile |
 | [data/tyre-comparisons.csv](data/tyre-comparisons.csv) | 256 popular size swaps: diameter change and real speed at an indicated 100 |
 | [data/classic-car-age.csv](data/classic-car-age.csv) | Build years 1980–2006: US 25-year import, Spain 30-year historic and UK 40-year historic tax class dates |
+| [data/tyre-load-index.csv](data/tyre-load-index.csv) | Load index 60–126: maximum load per tyre in kg and lb ([chart](https://shitboxgarage.com/tyre-load-index-chart/?utm_source=github&utm_medium=open-data)) |
+| [data/tyre-speed-rating.csv](data/tyre-speed-rating.csv) | Speed ratings J to Y in km/h and mph |
 | [data/checklists.json](data/checklists.json) | 5 workshop checklists, English and Spanish |
 | [checklists/](checklists/) | The same checklists as Markdown with tick boxes |
 
