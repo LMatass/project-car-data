@@ -19,6 +19,14 @@ project cars together. Use the calculators for any size or year not listed:
 - [Load index and speed rating chart](https://shitboxgarage.com/tyre-load-index-chart/?utm_source=github&utm_medium=open-data)
 - [VIN decoder and recall check](https://shitboxgarage.com/vin/?utm_source=github&utm_medium=open-data)
 
+## Put the charts on your site
+
+Club, forum and tyre shop sites can show the live charts with a plain iframe
+(no ads, no tracking): copy the code under "Add this chart to your site" on the
+[tyre size chart](https://shitboxgarage.com/tyre-size-chart/?utm_source=github&utm_medium=open-data) or the
+[load index chart](https://shitboxgarage.com/tyre-load-index-chart/?utm_source=github&utm_medium=open-data) (Spanish:
+[tabla de equivalencias](https://shitboxgarage.com/es/tabla-equivalencias-neumaticos/?utm_source=github&utm_medium=open-data)).
+
 ## Files
 
 | File | What it is |
@@ -357,4 +365,4 @@ commercially; please credit **Shitbox Garage** with a link to https://shitboxgar
 
 Suggested credit: `Data: <a href="https://shitboxgarage.com/">Shitbox Garage</a> (CC BY 4.0)`
 
-Generated 2026-11-30. Corrections and new sizes are welcome as issues or pull requests.
+Generated 2026-12-01. Corrections and new sizes are welcome as issues or pull requests.
